@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:39:43.295Z",
+  "generatedAt": "2026-12-07T20:06:28.420Z",
   "sources": {
     "uk": {
       "checked": 219,
@@ -68,11 +68,12 @@
       "ontbrekend": [],
       "ongebruiktAantal": 16,
       "ongebruikt": [
-        "palestine",
-        "bonaire-sint-eustatius-saba",
+        "st-helena-ascension-and-tristan-da-cunha",
+        "naoero",
         "the-bahamas",
         "sint-maarten",
-        "naoero",
+        "bonaire-sint-eustatius-saba",
+        "palestine",
         "netherlands",
         "mayotte",
         "gibraltar",
@@ -82,7 +83,6 @@
         "st-pierre-and-miquelon",
         "falkland-islands",
         "south-georgia-and-south-sandwich-islands",
-        "st-helena-ascension-and-tristan-da-cunha",
         "british-indian-ocean-territory"
       ]
     },
@@ -128,7 +128,14 @@
       ]
     },
     "es": {
-      "error": "504 https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx"
+      "checked": 195,
+      "broken": [],
+      "ontbrekend": [],
+      "ongebruiktAantal": 2,
+      "ongebruikt": [
+        "Países Bajos",
+        "Santa Sede"
+      ]
     },
     "dk": {
       "checked": 194,
@@ -214,7 +221,7 @@
     }
   },
   "steekproef": {
-    "dag": 20787,
+    "dag": 20794,
     "perBron": {
       "uk": {
         "gekoppeld": 219,
@@ -227,8 +234,8 @@
       "us": {
         "gekoppeld": 225,
         "getest": 6,
-        "ok": 6,
-        "verdacht": 0,
+        "ok": 5,
+        "verdacht": 1,
         "onbereikbaar": 0,
         "geblokkeerd": false
       },
@@ -259,9 +266,9 @@
       "au": {
         "gekoppeld": 220,
         "getest": 6,
-        "ok": 1,
-        "verdacht": 3,
-        "onbereikbaar": 2,
+        "ok": 4,
+        "verdacht": 2,
+        "onbereikbaar": 0,
         "geblokkeerd": false
       },
       "es": {
@@ -355,149 +362,133 @@
     },
     "verdacht": [
       {
+        "bron": "us",
+        "iso3": "TKL",
+        "land": "Tokelau-eilanden",
+        "id": "tokelau",
+        "reden": "geen advies teruggegeven",
+        "geblokkeerd": false
+      },
+      {
         "bron": "au",
-        "iso3": "HRV",
-        "land": "Kroatië",
-        "id": "europe/croatia",
+        "iso3": "PRI",
+        "land": "Puerto Rico",
+        "id": "americas/puerto-rico",
         "reden": "pagina zonder niveau en zonder inhoud (0 thema's) — mogelijk een stubpagina",
         "geblokkeerd": false
       },
       {
         "bron": "au",
-        "iso3": "MWI",
-        "land": "Malawi",
-        "id": "africa/malawi",
-        "reden": "pagina zonder niveau en zonder inhoud (0 thema's) — mogelijk een stubpagina",
-        "geblokkeerd": false
-      },
-      {
-        "bron": "au",
-        "iso3": "GAB",
-        "land": "Gabon",
-        "id": "africa/gabon",
+        "iso3": "CYM",
+        "land": "Kaaimaneilanden",
+        "id": "americas/cayman-islands",
         "reden": "pagina zonder niveau en zonder inhoud (0 thema's) — mogelijk een stubpagina",
         "geblokkeerd": false
       },
       {
         "bron": "ch",
-        "iso3": "DMA",
-        "land": "Dominica",
-        "id": "dominica/reisehinweise-fuerdominica.html",
+        "iso3": "RWA",
+        "land": "Rwanda",
+        "id": "ruanda/reisehinweise-fuerruanda.html",
         "reden": "geen advies teruggegeven",
         "geblokkeerd": false
       },
       {
         "bron": "ch",
-        "iso3": "KAZ",
-        "land": "Kazachstan",
-        "id": "kasachstan/reisehinweise-fuerkasachstan.html",
+        "iso3": "ZMB",
+        "land": "Zambia",
+        "id": "sambia/reisehinweise-fuersambia.html",
         "reden": "geen advies teruggegeven",
         "geblokkeerd": false
       },
       {
         "bron": "ch",
-        "iso3": "ROU",
-        "land": "Roemenië",
-        "id": "rumaenien/reisehinweise-fuerrumaenien.html",
+        "iso3": "AUS",
+        "land": "Australië",
+        "id": "australien/reisehinweise-fueraustralien.html",
         "reden": "geen advies teruggegeven",
         "geblokkeerd": false
       },
       {
         "bron": "ch",
-        "iso3": "VCT",
-        "land": "Saint Vincent en de Grenadines",
-        "id": "st-vincent-und-diegrenadinen/reisehinweise-fuerstvincentunddiegrenadinen.html",
+        "iso3": "GBR",
+        "land": "Verenigd Koninkrijk",
+        "id": "grossbritannien/reisehinweise-fuergrossbritannien.html",
         "reden": "geen advies teruggegeven",
         "geblokkeerd": false
       },
       {
         "bron": "ch",
-        "iso3": "GUY",
-        "land": "Guyana",
-        "id": "guyana/reisehinweise-fuerguyana.html",
+        "iso3": "KOR",
+        "land": "Zuid-Korea",
+        "id": "republik-korea/reisehinweise-fuerdierepublikkorea.html",
         "reden": "geen advies teruggegeven",
         "geblokkeerd": false
       },
       {
         "bron": "ch",
-        "iso3": "SSD",
-        "land": "Zuid-Sudan",
-        "id": "suedsudan/reisehinweise-fuerdensuedsudan.html",
+        "iso3": "BTN",
+        "land": "Bhutan",
+        "id": "bhutan/reisehinweise-fuerbhutan.html",
         "reden": "geen advies teruggegeven",
         "geblokkeerd": false
       }
     ],
     "onbereikbaar": [
       {
-        "bron": "au",
-        "iso3": "SVN",
-        "land": "Slovenië",
-        "id": "europe/slovenia",
-        "reden": "reader 402 https://www.smartraveller.gov.au/destinations/europe/slovenia — {\"data\":null,\"code\":402,\"name\":\"InsufficientBalanceError\",\"status\":40203,\"message\":\"A",
-        "geblokkeerd": false
-      },
-      {
-        "bron": "au",
-        "iso3": "ATG",
-        "land": "Antigua en Barbuda",
-        "id": "americas/antigua-and-barbuda",
-        "reden": "reader 402 https://www.smartraveller.gov.au/destinations/americas/antigua-and-barbuda — {\"data\":null,\"code\":402,\"name\":\"InsufficientBalanceError\",\"status\":40203",
-        "geblokkeerd": false
-      },
-      {
         "bron": "fi",
-        "iso3": "COD",
-        "land": "Congo, Democratische Republiek",
-        "id": "CD",
-        "reden": "403 https://um.fi/matkustustiedote/-/c/CD",
+        "iso3": "ZAF",
+        "land": "Zuid-Afrika",
+        "id": "ZA",
+        "reden": "403 https://um.fi/matkustustiedote/-/c/ZA",
         "geblokkeerd": false
       },
       {
         "bron": "no",
-        "iso3": "SEN",
-        "land": "Senegal",
-        "id": "senegal/2414687",
-        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_senegal/id2414687/ (direct: 403 https://www",
+        "iso3": "RUS",
+        "land": "Rusland",
+        "id": "russland/2416298",
+        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_russland/id2416298/ (direct: 403 https://ww",
         "geblokkeerd": true
       },
       {
         "bron": "no",
-        "iso3": "BDI",
-        "land": "Burundi",
-        "id": "burundi/2415929",
-        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_burundi/id2415929/ (direct: 403 https://www",
+        "iso3": "GNB",
+        "land": "Guinee-Bissau",
+        "id": "guineabissau/2414888",
+        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_guineabissau/id2414888/ (direct: 403 https:",
         "geblokkeerd": true
       },
       {
         "bron": "no",
-        "iso3": "NRU",
-        "land": "Nauru",
-        "id": "nauru/2428988",
-        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_nauru/id2428988/ (direct: 403 https://www.r",
+        "iso3": "GNQ",
+        "land": "Equatoriaal-Guinea",
+        "id": "ekvatorialguinea/2416217",
+        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_ekvatorialguinea/id2416217/ (direct: 403 ht",
         "geblokkeerd": true
       },
       {
         "bron": "no",
-        "iso3": "NAM",
-        "land": "Namibië",
-        "id": "namibia/2424510",
-        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_namibia/id2424510/ (direct: 403 https://www",
+        "iso3": "BHS",
+        "land": "Bahama's",
+        "id": "bahamas/2428963",
+        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_bahamas/id2428963/ (direct: 403 https://www",
         "geblokkeerd": true
       },
       {
         "bron": "no",
-        "iso3": "MDG",
-        "land": "Madagaskar",
-        "id": "madagaskar/2414947",
-        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_madagaskar/id2414947/ (direct: 403 https://",
+        "iso3": "UGA",
+        "land": "Uganda",
+        "id": "uganda/2415945",
+        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_uganda/id2415945/ (direct: 403 https://www.",
         "geblokkeerd": true
       },
       {
         "bron": "no",
-        "iso3": "IND",
-        "land": "India",
-        "id": "india/2414743",
-        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_india/id2414743/ (direct: 403 https://www.r",
+        "iso3": "DZA",
+        "land": "Algerije",
+        "id": "algerie/2414745",
+        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_algerie/id2414745/ (direct: 403 https://www",
         "geblokkeerd": true
       }
     ]
