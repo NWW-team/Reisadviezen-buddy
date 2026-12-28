@@ -33,7 +33,11 @@
     "LCA": "st-lucia",
     "VCT": "st-vincent-and-the-grenadines",
     "KNA": "st-kitts-and-nevis",
-    "TWN": "taiwan"
+    "TWN": "taiwan",
+    "SXM": "sint-maarten",
+    "BQ-SA": "bonaire-sint-eustatius-saba",
+    "BQ-SE": "bonaire-sint-eustatius-saba",
+    "BQ-BO": "bonaire-sint-eustatius-saba"
   },
   "us": {
     "KOR": "south-korea",
