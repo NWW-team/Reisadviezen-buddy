@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:01:11.896Z",
+  "generatedAt": "2026-12-28T17:09:31.302Z",
   "sources": {
     "uk": {
       "checked": 219,
@@ -128,14 +128,7 @@
       ]
     },
     "es": {
-      "checked": 195,
-      "broken": [],
-      "ontbrekend": [],
-      "ongebruiktAantal": 2,
-      "ongebruikt": [
-        "Países Bajos",
-        "Santa Sede"
-      ]
+      "error": "504 https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Recomendaciones-de-viaje.aspx"
     },
     "dk": {
       "checked": 194,
@@ -221,13 +214,13 @@
     }
   },
   "steekproef": {
-    "dag": 20808,
+    "dag": 20815,
     "perBron": {
       "uk": {
         "gekoppeld": 219,
         "getest": 6,
-        "ok": 6,
-        "verdacht": 0,
+        "ok": 4,
+        "verdacht": 2,
         "onbereikbaar": 0,
         "geblokkeerd": false
       },
@@ -267,16 +260,16 @@
         "gekoppeld": 220,
         "getest": 6,
         "ok": 0,
-        "verdacht": 4,
-        "onbereikbaar": 2,
+        "verdacht": 1,
+        "onbereikbaar": 5,
         "geblokkeerd": false
       },
       "es": {
         "gekoppeld": 195,
         "getest": 6,
-        "ok": 6,
+        "ok": 0,
         "verdacht": 0,
-        "onbereikbaar": 0,
+        "onbereikbaar": 6,
         "geblokkeerd": false
       },
       "de": {
@@ -338,9 +331,9 @@
       "no": {
         "gekoppeld": 178,
         "getest": 6,
-        "ok": 6,
+        "ok": 0,
         "verdacht": 0,
-        "onbereikbaar": 0,
+        "onbereikbaar": 6,
         "geblokkeerd": true
       },
       "at": {
@@ -362,82 +355,74 @@
     },
     "verdacht": [
       {
-        "bron": "au",
-        "iso3": "LUX",
-        "land": "Luxemburg",
-        "id": "europe/luxembourg",
+        "bron": "uk",
+        "iso3": "BQ-SA",
+        "land": "Saba",
+        "id": "bonaire-st-eustatius-saba",
+        "reden": "pagina zonder niveau en zonder inhoud (0 thema's) — mogelijk een stubpagina",
+        "geblokkeerd": false
+      },
+      {
+        "bron": "uk",
+        "iso3": "BQ-SE",
+        "land": "Sint Eustatius",
+        "id": "bonaire-st-eustatius-saba",
         "reden": "pagina zonder niveau en zonder inhoud (0 thema's) — mogelijk een stubpagina",
         "geblokkeerd": false
       },
       {
         "bron": "au",
-        "iso3": "KNA",
-        "land": "Saint Kitts en Nevis",
-        "id": "americas/saint-kitts-and-nevis",
-        "reden": "pagina zonder niveau en zonder inhoud (0 thema's) — mogelijk een stubpagina",
-        "geblokkeerd": false
-      },
-      {
-        "bron": "au",
-        "iso3": "SYC",
-        "land": "Seychellen",
-        "id": "africa/seychelles",
-        "reden": "pagina zonder niveau en zonder inhoud (0 thema's) — mogelijk een stubpagina",
-        "geblokkeerd": false
-      },
-      {
-        "bron": "au",
-        "iso3": "GHA",
-        "land": "Ghana",
-        "id": "africa/ghana",
+        "iso3": "DJI",
+        "land": "Djibouti",
+        "id": "africa/djibouti",
         "reden": "pagina zonder niveau en zonder inhoud (0 thema's) — mogelijk een stubpagina",
         "geblokkeerd": false
       },
       {
         "bron": "ch",
-        "iso3": "PLW",
-        "land": "Palau",
-        "id": "palau/reisehinweise-fuerpalau.html",
+        "iso3": "FRA",
+        "land": "Frankrijk",
+        "id": "frankreich/reisehinweise-fuerfrankreich.html",
         "reden": "geen advies teruggegeven",
         "geblokkeerd": false
       },
       {
         "bron": "ch",
-        "iso3": "PNG",
-        "land": "Papoea-Nieuw-Guinea",
-        "id": "papua-neuguinea/reisehinweise-fuerpapua-neuguinea.html",
+        "iso3": "ESP",
+        "land": "Spanje",
+        "id": "spanien/reisehinweise-fuerspanien.html",
         "reden": "geen advies teruggegeven",
         "geblokkeerd": false
       },
       {
         "bron": "ch",
-        "iso3": "MLT",
-        "land": "Malta",
-        "id": "malta/reisehinweise-fuermalta.html",
+        "iso3": "BRN",
+        "land": "Brunei Darussalam",
+        "id": "brunei-darussalam/reisehinweise-fuerbruneidarussalam.html",
         "reden": "geen advies teruggegeven",
         "geblokkeerd": false
       },
       {
         "bron": "ch",
-        "iso3": "ALB",
-        "land": "Albanië",
-        "id": "albanien/reisehinweise-fueralbanien.html",
+        "iso3": "BOL",
+        "land": "Bolivia",
+        "id": "bolivien/reisehinweise-fuerbolivien.html",
         "reden": "geen advies teruggegeven",
         "geblokkeerd": false
       },
       {
         "bron": "ch",
-        "iso3": "TZA",
-        "land": "Tanzania",
-        "id": "tansania/reisehinweise-fuertansania.html",
+        "iso3": "IDN",
+        "land": "Indonesië",
+        "id": "indonesien/reisehinweise-fuerindonesien.html",
         "reden": "geen advies teruggegeven",
         "geblokkeerd": false
       },
       {
         "bron": "ch",
-        "iso3": "PER",
-        "land": "Peru",
-        "id": "peru/reisehinweise-fuerperu.html",
+        "iso3": "ARM",
+        "land": "Armenië",
+        "id": "armenien/reisehinweise-fuerarmenien.html",
         "reden": "geen advies teruggegeven",
         "geblokkeerd": false
       }
@@ -445,31 +430,151 @@
     "onbereikbaar": [
       {
         "bron": "au",
-        "iso3": "MUS",
-        "land": "Mauritius",
-        "id": "africa/mauritius",
-        "reden": "reader 402 https://www.smartraveller.gov.au/destinations/africa/mauritius — {\"data\":null,\"code\":402,\"name\":\"InsufficientBalanceError\",\"status\":40203,\"message\":\"",
+        "iso3": "PHL",
+        "land": "Filipijnen",
+        "id": "asia/philippines",
+        "reden": "reader 402 https://www.smartraveller.gov.au/destinations/asia/philippines — {\"data\":null,\"code\":402,\"name\":\"InsufficientBalanceError\",\"status\":40203,\"message\":\"",
         "geblokkeerd": false
       },
       {
         "bron": "au",
-        "iso3": "PYF",
-        "land": "Frans-Polynesië",
-        "id": "pacific/french-polynesia",
-        "reden": "reader 402 https://www.smartraveller.gov.au/destinations/pacific/french-polynesia — {\"data\":null,\"code\":402,\"name\":\"InsufficientBalanceError\",\"status\":40203,\"me",
+        "iso3": "EGY",
+        "land": "Egypte",
+        "id": "africa/egypt",
+        "reden": "reader 402 https://www.smartraveller.gov.au/destinations/africa/egypt — {\"data\":null,\"code\":402,\"name\":\"InsufficientBalanceError\",\"status\":40203,\"message\":\"Acco",
+        "geblokkeerd": false
+      },
+      {
+        "bron": "au",
+        "iso3": "MNE",
+        "land": "Montenegro",
+        "id": "europe/montenegro",
+        "reden": "reader 402 https://www.smartraveller.gov.au/destinations/europe/montenegro — {\"data\":null,\"code\":402,\"name\":\"InsufficientBalanceError\",\"status\":40203,\"message\":",
+        "geblokkeerd": false
+      },
+      {
+        "bron": "au",
+        "iso3": "CHL",
+        "land": "Chili",
+        "id": "americas/chile",
+        "reden": "reader 402 https://www.smartraveller.gov.au/destinations/americas/chile — {\"data\":null,\"code\":402,\"name\":\"InsufficientBalanceError\",\"status\":40203,\"message\":\"Ac",
+        "geblokkeerd": false
+      },
+      {
+        "bron": "au",
+        "iso3": "IRN",
+        "land": "Iran",
+        "id": "asia/iran-islamic-republic-of",
+        "reden": "reader 402 https://www.smartraveller.gov.au/destinations/asia/iran-islamic-republic-of — {\"data\":null,\"code\":402,\"name\":\"InsufficientBalanceError\",\"status\":4020",
+        "geblokkeerd": false
+      },
+      {
+        "bron": "es",
+        "iso3": "IRQ",
+        "land": "Irak",
+        "id": "Irak",
+        "reden": "504 https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Irak",
+        "geblokkeerd": false
+      },
+      {
+        "bron": "es",
+        "iso3": "ARE",
+        "land": "Verenigde Arabische Emiraten",
+        "id": "Emiratos Árabes Unidos",
+        "reden": "504 https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Emiratos%20%C3%81rabes%20Unidos",
+        "geblokkeerd": false
+      },
+      {
+        "bron": "es",
+        "iso3": "SAU",
+        "land": "Saoedi-Arabië",
+        "id": "Arabia Saudí",
+        "reden": "504 https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Arabia%20Saud%C3%AD",
+        "geblokkeerd": false
+      },
+      {
+        "bron": "es",
+        "iso3": "KWT",
+        "land": "Koeweit",
+        "id": "Kuwait",
+        "reden": "504 https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Kuwait",
+        "geblokkeerd": false
+      },
+      {
+        "bron": "es",
+        "iso3": "QAT",
+        "land": "Qatar",
+        "id": "Catar",
+        "reden": "504 https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Catar",
+        "geblokkeerd": false
+      },
+      {
+        "bron": "es",
+        "iso3": "BHR",
+        "land": "Bahrein",
+        "id": "Bahréin",
+        "reden": "503 https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Detalle-recomendaciones-de-viaje.aspx?trc=Bahr%C3%A9in",
         "geblokkeerd": false
       },
       {
         "bron": "fi",
-        "iso3": "BLZ",
-        "land": "Belize",
-        "id": "BZ",
-        "reden": "403 https://um.fi/matkustustiedote/-/c/BZ",
+        "iso3": "TZA",
+        "land": "Tanzania",
+        "id": "TZ",
+        "reden": "403 https://um.fi/matkustustiedote/-/c/TZ",
         "geblokkeerd": false
+      },
+      {
+        "bron": "no",
+        "iso3": "ROU",
+        "land": "Roemenië",
+        "id": "romania/2414864",
+        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_romania/id2414864/ (direct: 403 https://www",
+        "geblokkeerd": true
+      },
+      {
+        "bron": "no",
+        "iso3": "VCT",
+        "land": "Saint Vincent en de Grenadines",
+        "id": "saintvincent/2428984",
+        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_saintvincent/id2428984/ (direct: 403 https:",
+        "geblokkeerd": true
+      },
+      {
+        "bron": "no",
+        "iso3": "GUY",
+        "land": "Guyana",
+        "id": "guyana/2415199",
+        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_guyana/id2415199/ (direct: 403 https://www.",
+        "geblokkeerd": true
+      },
+      {
+        "bron": "no",
+        "iso3": "SSD",
+        "land": "Zuid-Sudan",
+        "id": "sorsudan/2429140",
+        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_sorsudan/id2429140/ (direct: 403 https://ww",
+        "geblokkeerd": true
+      },
+      {
+        "bron": "no",
+        "iso3": "AUT",
+        "land": "Oostenrijk",
+        "id": "osterrike/2414941",
+        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_osterrike/id2414941/ (direct: 403 https://w",
+        "geblokkeerd": true
+      },
+      {
+        "bron": "no",
+        "iso3": "JAM",
+        "land": "Jamaica",
+        "id": "jamaica/2428981",
+        "reden": "norway: Cloudflare-botcheck op https://www.regjeringen.no/no/tema/utenrikssaker/reiseinformasjon/velg-land/reiseinfo_jamaica/id2428981/ (direct: 403 https://www",
+        "geblokkeerd": true
       }
     ]
   },
   "totalBroken": 6,
   "totalOntbrekend": 1,
-  "totalVerdacht": 10
+  "totalVerdacht": 9
 }
